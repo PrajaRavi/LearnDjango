@@ -1,0 +1,21 @@
+
+{% load django_browser_reload %}
+{% load static tailwind_tags %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>{% block title %}Home Page kaie ho{% endblock title %}</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    {% tailwind_css %}
+</head>
+
+<body class="bg-blue-300-50 text-black font-serif leading-normal tracking-normal">
+    <h1 class="font-bold text-3xl text-red-700">This is header</h1>
+    {% block content %}{% endblock content %}
+    <h1 class="font-bold text-3xl text-red-700">This is fotter</h1>
+
+  {% django_browser_reload_script %}
+</body>
+</html>
